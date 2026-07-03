@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abebaw Abebe — Full-Stack Software Architect & Creative Developer</title>
+  <meta name="description" content="Portfolio of Abebaw Abebe — Full-Stack Software Architect, AI & FinTech Platform Developer, Creative Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER / LANDING ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <p class="preloader__kicker">abebaw.core</p>
+      <h2 class="preloader__title">
+        <span class="preloader__line"><span>Full-Stack Architect.</span></span>
+        <span class="preloader__line"><span>AI &amp; FinTech Developer.</span></span>
+        <span class="preloader__line"><span>Creative Engineer.</span></span>
+      </h2>
+      <div class="preloader__counter"><span id="loaderCount">0</span>%</div>
+      <div class="preloader__bar"><span id="loaderBar"></span></div>
+    </div>
+    <div class="preloader__curtain"></div>
+  </div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo" data-magnetic>abebaw<span>.core</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about" class="nav__link" data-magnetic>About</a>
+      <a href="#skills" class="nav__link" data-magnetic>Skills</a>
+      <a href="#projects" class="nav__link" data-magnetic>Projects</a>
+      <a href="#experience" class="nav__link" data-magnetic>Experience</a>
+      <a href="#contact" class="nav__link nav__link--cta" data-magnetic>Let's Talk</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="#about" class="menu__link">About</a>
+      <a href="#skills" class="menu__link">Skills</a>
+      <a href="#projects" class="menu__link">Projects</a>
+      <a href="#experience" class="menu__link">Experience</a>
+      <a href="#contact" class="menu__link">Contact</a>
+    </nav>
+    <div class="menu__meta">
+      <a href="mailto:abebaw@abebaw.core">abebaw@abebaw.core</a>
+      <span>Ethiopia · UTC+3</span>
+    </div>
+  </div>
+
+  <main id="smooth-content">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__kicker reveal-chars">Full-Stack Software Architect — AI &amp; FinTech</p>
+        <h1 class="hero__title" aria-label="Abebaw Abebe">
+          <span class="hero__line"><span class="hero__word">ABEBAW</span></span>
+          <span class="hero__line hero__line--indent"><span class="hero__word hero__word--outline">ABEBE</span></span>
+        </h1>
+        <div class="hero__row">
+          <p class="hero__desc">
+            I design and build scalable web applications, intelligent automation
+            systems, and secure digital products — engineered to be reliable,
+            user-centered, and business-ready.
+          </p>
+          <a href="#projects" class="btn btn--primary" data-magnetic>
+            <span>View Selected Work</span>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 13L13 1M13 1H4M13 1v9" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__footer">
+        <span class="hero__loc">Based in Ethiopia — working worldwide</span>
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Scroll</span>
+          <div class="hero__scroll-line"><i></i></div>
+        </div>
+        <span class="hero__avail"><i class="dot"></i> Available for projects</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Software Architecture</span><i>✦</i>
+        <span>AI Applications</span><i>✦</i>
+        <span>FinTech Platforms</span><i>✦</i>
+        <span>SaaS Products</span><i>✦</i>
+        <span>UI/UX Design</span><i>✦</i>
+        <span>3D Web Experiences</span><i>✦</i>
+        <span>Motion Graphics</span><i>✦</i>
+        <span>Performance</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title reveal-lines">About</h2>
+      </div>
+      <div class="about__grid">
+        <p class="about__lead reveal-lines">
+          Highly skilled Full-Stack Software Architect and AI/FinTech Platform
+          Developer with experience designing, developing, and deploying scalable
+          web applications, intelligent automation systems, and secure digital
+          products.
+        </p>
+        <div class="about__side">
+          <p class="reveal-fade">
+            I combine software architecture, frontend and backend engineering,
+            and product-focused UI/UX design to deliver high-performance
+            solutions that are reliable, user-centered, and business-ready.
+          </p>
+          <ul class="about__facts">
+            <li class="reveal-fade"><span>Education</span>Software Engineering — KTH Royal Institute of Technology, Sweden</li>
+            <li class="reveal-fade"><span>Certifications</span>AI &amp; Software Development · Cloud Technologies · UI/UX Design</li>
+            <li class="reveal-fade"><span>Languages</span>English · Amharic</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title reveal-lines">Technical Skills</h2>
+      </div>
+      <div class="skills__grid">
+        <article class="skill-card">
+          <h3>Languages</h3>
+          <ul><li>JavaScript</li><li>TypeScript</li><li>HTML5</li><li>CSS3</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Frontend</h3>
+          <ul><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Backend</h3>
+          <ul><li>Node.js</li><li>Express.js</li><li>REST APIs</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Databases</h3>
+          <ul><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Supabase</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>AI &amp; Automation</h3>
+          <ul><li>LLM Integration</li><li>AI Chatbots</li><li>AI Voice Agents</li><li>Prompt Engineering</li><li>Workflow Automation</li></ul>
+        </article>
+        <article class="skill-card">
+          <h3>Design &amp; Creative</h3>
+          <ul><li>UI/UX Design</li><li>Motion Graphics</li><li>Branding</li><li>3D Design</li><li>Interactive Experiences</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects section" id="projects">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title reveal-lines">Selected Projects</h2>
+      </div>
+
+      <div class="projects__list">
+        <a class="project" href="#contact" data-cursor="View">
+          <span class="project__num">/01</span>
+          <div class="project__body">
+            <h3 class="project__title">AI Medical Consultation Platform</h3>
+            <p class="project__desc">AI-powered healthcare platform with intelligent consultation, AI-assisted diagnostics, real-time communication, patient monitoring, and interactive healthcare services.</p>
+          </div>
+          <span class="project__tags">AI · Healthcare · Real-time</span>
+          <span class="project__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="project" href="#contact" data-cursor="View">
+          <span class="project__num">/02</span>
+          <div class="project__body">
+            <h3 class="project__title">Smart Stock &amp; Inventory Management</h3>
+            <p class="project__desc">Complete inventory platform featuring inventory tracking, sales management, stock monitoring, reporting dashboards, and business analytics.</p>
+          </div>
+          <span class="project__tags">SaaS · Analytics · Dashboards</span>
+          <span class="project__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="project" href="#contact" data-cursor="View">
+          <span class="project__num">/03</span>
+          <div class="project__body">
+            <h3 class="project__title">Digital Legacy Platform</h3>
+            <p class="project__desc">Digital storytelling and preservation platform with AI-assisted content creation, family history management, digital archives, and secure asset management.</p>
+          </div>
+          <span class="project__tags">AI · Archives · Security</span>
+          <span class="project__arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="project" href="#contact" data-cursor="View">
+          <span class="project__num">/04</span>
+          <div class="project__body">
+            <h3 class="project__title">FinTech &amp; Digital Platform Solutions</h3>
+            <p class="project__desc">Secure financial technology systems including payment workflows, digital financial services, user management, and administrative portals.</p>
+          </div>
+          <span class="project__tags">FinTech · Payments · Security</span>
+          <span class="project__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience">
+      <div class="section__head">
+        <span class="section__index">04</span>
+        <h2 class="section__title reveal-lines">Experience</h2>
+      </div>
+      <div class="experience__card reveal-fade">
+        <div class="experience__top">
+          <h3>Full-Stack Software Architect &amp; Creative Developer</h3>
+          <span>Freelance / Independent</span>
+        </div>
+        <p>
+          Design and develop scalable digital products for businesses and
+          organizations, with a focus on product quality, system reliability,
+          and modern user experience.
+        </p>
+        <ul class="experience__tags">
+          <li>Enterprise Architecture</li>
+          <li>Responsive Web &amp; Mobile Apps</li>
+          <li>AI-Powered Platforms</li>
+          <li>Secure FinTech Systems</li>
+          <li>CMS Platforms</li>
+          <li>Interactive Portfolios</li>
+          <li>UI/UX Systems</li>
+          <li>AI Voice Assistants</li>
+          <li>Branding &amp; Motion Design</li>
+          <li>Performance &amp; Accessibility</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <p class="contact__kicker reveal-chars">Have a project in mind?</p>
+      <a href="mailto:abebaw@abebaw.core" class="contact__title" data-cursor="Say hi">
+        <span class="contact__line"><span>LET'S WORK</span></span>
+        <span class="contact__line"><span class="contact__outline">TOGETHER</span></span>
+      </a>
+      <div class="contact__links">
+        <a href="mailto:abebaw@abebaw.core" class="btn btn--ghost" data-magnetic>abebaw@abebaw.core</a>
+        <a href="https://linkedin.com/in/abebawcore" target="_blank" rel="noopener" class="btn btn--ghost" data-magnetic>LinkedIn</a>
+        <a href="https://github.com/abebawcore" target="_blank" rel="noopener" class="btn btn--ghost" data-magnetic>GitHub</a>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <span>© 2026 Abebaw Abebe — abebaw.core</span>
+      <span>Ethiopia · Built with GSAP</span>
+      <a href="#hero" id="backToTop" data-magnetic>Back to top ↑</a>
+    </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

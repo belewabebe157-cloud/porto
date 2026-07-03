@@ -1,0 +1,74 @@
+/* ============================================================
+   abebaw.core — design tokens
+   Brand: Carbon Blue / Cream White / Light Gray.
+   Light mode = Carbon Blue on Cream White.
+   Dark mode  = Cream White on Carbon Blue.
+   ============================================================ */
+
+:root {
+  --carbon-blue: #1B2432;
+  --cream-white: #F6F1E7;
+  --light-gray:  #C6C9CC;
+
+  --font-sans: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-display: 'Syne', sans-serif;
+
+  /* Fixed brand accent used in projects + contact display sections */
+  --lime: #c9f24b;
+  --lime-ink: #101206;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --space-section: clamp(48px, 6vw, 72px);
+}
+
+/* Light mode */
+:root,
+html[data-theme="light"] {
+  --bg:            var(--cream-white);
+  --surface:       color-mix(in srgb, var(--light-gray) 14%, var(--cream-white));
+  --surface-2:     color-mix(in srgb, var(--light-gray) 26%, var(--cream-white));
+  --border:        color-mix(in srgb, var(--light-gray) 65%, var(--cream-white));
+  --border-strong: var(--light-gray);
+  --text:          var(--carbon-blue);
+  --text-soft:     color-mix(in srgb, var(--carbon-blue) 78%, var(--cream-white));
+  --text-mute:     color-mix(in srgb, var(--carbon-blue) 52%, var(--cream-white));
+  --accent:        var(--carbon-blue);
+  --accent-hi:     var(--carbon-blue);
+  --accent-tint:   color-mix(in srgb, var(--carbon-blue)  8%, transparent);
+  --accent-border: color-mix(in srgb, var(--carbon-blue) 32%, transparent);
+  --frame-bg:      var(--surface-2);
+  --card-shadow:   0 1px 3px color-mix(in srgb, var(--carbon-blue) 8%, transparent);
+  --overlay:       color-mix(in srgb, var(--carbon-blue) 55%, transparent);
+  --dot-color:     var(--light-gray);
+  --dot-opacity:   0.55;
+  --glow:          color-mix(in srgb, var(--carbon-blue) 5%, transparent);
+  --scrollbar:     var(--light-gray);
+  --glass:         color-mix(in srgb, var(--cream-white) 72%, transparent);
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --bg:            var(--carbon-blue);
+  --surface:       color-mix(in srgb, var(--light-gray) 10%, var(--carbon-blue));
+  --surface-2:     color-mix(in srgb, var(--light-gray) 16%, var(--carbon-blue));
+  --border:        color-mix(in srgb, var(--light-gray) 28%, var(--carbon-blue));
+  --border-strong: color-mix(in srgb, var(--light-gray) 42%, var(--carbon-blue));
+  --text:          var(--cream-white);
+  --text-soft:     color-mix(in srgb, var(--cream-white) 76%, var(--carbon-blue));
+  --text-mute:     color-mix(in srgb, var(--cream-white) 50%, var(--carbon-blue));
+  --accent:        var(--cream-white);
+  --accent-hi:     var(--cream-white);
+  --accent-tint:   color-mix(in srgb, var(--cream-white) 10%, transparent);
+  --accent-border: color-mix(in srgb, var(--cream-white) 34%, transparent);
+  --frame-bg:      var(--surface-2);
+  --card-shadow:   none;
+  --overlay:       color-mix(in srgb, black 75%, transparent);
+  --dot-color:     var(--light-gray);
+  --dot-opacity:   0.22;
+  --glow:          color-mix(in srgb, var(--cream-white) 6%, transparent);
+  --scrollbar:     var(--light-gray);
+  --glass:         color-mix(in srgb, var(--carbon-blue) 70%, transparent);
+}
